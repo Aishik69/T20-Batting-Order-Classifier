@@ -1,0 +1,265 @@
+Name,Matches Played,Innings Played,Total Runs,Highest Score (HS),Strike Rate,Average,Balls Faced,Not-outs,Ducks (0 runs),Fours,Sixes,Centuries (100s),Half-centuries (50s),Bowling Ability,All-round Ability,Cluster_Label,Batting Order Label,y_target
+Rohit Sharma,159,151,4231,121,140.89,32.05,3003,19,0,383,205,0,0,Top order Batter,No,1,Top Order,1
+Virat Kohli,125,117,4188,122,137.04,48.69,3056,31,0,369,124,0,0,Top order Batter,No,1,Top Order,1
+Suryakumar Yadav,99,93,2788,117,163.23,35.29,1708,14,0,251,155,0,0,Batter,No,1,Top Order,1
+Hardik Pandya,124,97,2002,71,143.51,28.6,1395,27,0,151,106,0,0,Did Hardik marshal his bowlers well against Titans?,Yes,1,Top Order,1
+Jasprit Bumrah,83,10,8,7,53.33,2.0,15,6,0,1,0,0,0,Bowler,No,3,Tailender,4
+Rishabh Pant,76,66,1209,65,127.26,23.25,950,14,0,111,44,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Ravindra Jadeja,74,41,515,46,127.16,21.45,405,17,0,39,14,0,0,"In October 2019 he became the quickest left-arm bowler to reach 200 Test wickets. Six years before that, he had became the first Indian since Anil Kumble in 1993 to top the ICC ODI bowling rankings. In the IPL, he drew a scarcely believable bid of US$2 million in 2012.",Yes,2,Mid Order,2
+Axar Patel,85,52,681,65,135.11,20.02,504,18,0,48,28,0,0,Aaron: Axar an anomaly against left-handed batters,Yes,2,Mid Order,2
+Kuldeep Yadav,50,9,47,23,69.11,9.4,68,4,0,2,0,0,0,Bowler,No,0,Low Order,3
+Yashasvi Jaiswal,23,22,723,100,164.31,36.15,440,2,0,82,38,0,0,Opening Batter,No,2,Mid Order,2
+Shubman Gill,36,36,869,126,138.59,28.03,627,5,0,98,26,0,0,Top order Batter,No,2,Mid Order,2
+Sanju Samson,52,44,1032,111,148.06,25.8,697,4,0,82,58,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Ishan Kishan,32,32,796,89,124.37,25.67,640,1,0,79,36,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Shivam Dube,50,36,639,63,139.82,26.62,457,12,0,45,34,0,0,"Within his first year of white-ball debut in domestic cricket, Dube had started hitting boundaries in the lower order and picking wickets. His Ranji Trophy debut also put him in the spotlight when he bagged a five-for to dismiss five of Karnataka's top six batters, combined with a brisk 71 down the order. But the headline moment came when he smashed five sixes in an over off Pravin Tambe in a Mumbai T20 league game and repeated the feat in a Ranji match against Baroda, just a day before the IPL auction in December 2018. That season, Dube had also taken a seven-for against Karnataka and struck his maiden first-class century. Those shot his value up so much that RCB splurged Rs 5 crore for him. However, he couldn't prove to be the finisher RCB wanted him to be for two seasons and he switched to Rajasthan Royals for the 2020 season.",Yes,2,Mid Order,2
+Washington Sundar,58,24,254,50,134.39,16.93,189,9,0,21,13,0,0,"Like R Ashwin from Tamil Nadu before him, Washington Sundar went from being a batter as a youngster to making his name as an offspinner. After representing India at the 2016 Under-19 World Cup, he replaced Ashwin at Rising Pune Supergiant in the 2017 IPL, and bowled with an impressive economy rate to help his side to the final.",Yes,0,Low Order,3
+Ravi Bishnoi,42,13,55,9,130.95,7.85,42,6,0,8,1,0,0,Bowler,No,0,Low Order,3
+Mohammed Siraj,16,4,14,7,87.5,7.0,16,2,0,1,0,0,0,Bowler,No,0,Low Order,3
+Avesh Khan,25,5,27,16,135.0,13.5,20,3,0,3,1,0,0,Bowler,No,0,Low Order,3
+Tilak Varma,40,37,1183,120,144.09,49.29,821,13,0,91,61,0,0,Tilak Varma moves to No. 4 in T20Is; Chakravarthy solidifies top spot among bowlers,No,2,Mid Order,2
+Ruturaj Gaikwad,23,20,633,123,143.53,39.56,441,4,0,65,24,0,0,Batter,No,2,Mid Order,2
+Robert Walpole,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Varun Chakravarthy,33,6,2,1,20.0,0.66,10,3,0,0,0,0,0,Bowler,No,3,Tailender,4
+Yuzvendra Chahal,80,6,6,3,46.15,3.0,13,4,0,0,0,0,0,Bowler,No,3,Tailender,4
+Shreyas Iyer,51,47,1104,74,136.12,30.66,811,11,0,90,44,0,0,Top order Batter,No,2,Mid Order,2
+Deepak Chahar,25,7,53,31,189.28,26.5,28,5,0,4,4,0,0,Bowler,No,0,Low Order,3
+Bhuvneshwar Kumar,87,21,67,16,71.27,8.37,94,13,0,0,0,0,0,Bowler,No,0,Low Order,3
+Jason Holder,86,62,746,38,135.39,17.34,551,19,0,46,46,0,0,"Barbados-born Holder played one first-class game before being called up for the 2010 Under-19 World Cup in New Zealand, where he was his team's leading bowler, with 12 wickets. He made his international debut in Australia early in 2013, and his first Test came against New Zealand in Bridgetown in June 2014, where he took two wickets and made a fighting 52 at No. 7.",No,2,Mid Order,2
+Mitchell Marsh,81,76,2083,103,139.79,33.06,1490,13,0,178,105,0,0,"An immensely powerful batter, he is particularly strong against the short ball. As a bowler, he was brisk in his younger days but his body has not always allowed him to operate at full capacity.",Yes,1,Top Order,1
+David Warner,110,110,3277,100,142.47,33.43,2300,12,0,337,122,0,0,Opening Batter,No,1,Top Order,1
+Travis Head,47,45,1197,91,156.67,29.19,764,4,0,129,55,0,0,Middle order Batter,No,2,Mid Order,2
+Glenn Maxwell,126,115,2835,145,155.76,29.22,1820,18,0,240,148,0,0,"Late in 2019, Maxwell took a mental-health break from the game. The time away, along with conversations about his role with white-ball captain Aaron Finch, helped revive his form - he made five scores of over 45 in six ODI innings in 2020, had an impressive IPL season with Royal Challengers Bangalore the following year. In January 2022, became the first batter to breach the 150-run mark in a BBL innings. Although remaining an IPL regular, he had two forgettable seasons in 2024 and 2025.",Yes,1,Top Order,1
+Marcus Stoinis,82,66,1338,78,147.51,31.85,907,24,0,110,65,0,0,"A powerful, versatile batter and medium-pace bowler, Marcus Stoinis has been a mainstay in Australia's limited-overs sides, a dominant presence in the BBL, and a sought-after IPL performer.",Yes,2,Mid Order,2
+Matthew Wade,92,68,1202,80,134.15,26.13,896,22,0,95,46,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Pat Cummins,57,27,158,28,118.79,10.53,133,12,0,11,7,0,0,Bowler,No,0,Low Order,3
+Mitchell Starc,65,21,98,14,98.0,9.8,100,11,0,4,2,0,0,Bowler,No,0,Low Order,3
+Adam Zampa,108,26,69,13,84.14,4.6,82,11,0,7,0,0,0,Bowler,No,0,Low Order,3
+Josh Hazlewood,60,12,29,13,103.57,9.66,28,9,0,2,1,0,0,Bowler,No,0,Low Order,3
+Sean Abbott,28,12,50,13,104.16,8.33,48,6,0,4,1,0,0,"Sean Abbott has developed into one of the most versatile bowling allrounders in Australian domestic cricket. A wicket-taking fast-medium bowler who also strikes the ball cleanly with the bat, and also a brilliant fielder, he made his return to international cricket late in 2019 against Pakistan in a T20I five years after his debut. It was a worthy reward for several outstanding seasons with the Sydney Sixers in the BBL where he was one of the most prolific wicket-takers in the competition and specialised in the death overs.",Yes,0,Low Order,3
+Cameron Green,21,20,521,62,160.3,32.56,325,4,0,42,31,0,0,Ben Stokes and Jofra Archer got the deficit below 100 in the morning but England's bowlers were unable to maintain sustained pressure,Yes,2,Mid Order,2
+Mitchell Marsh,81,76,2083,103,139.79,33.06,1490,13,0,178,105,0,0,"An immensely powerful batter, he is particularly strong against the short ball. As a bowler, he was brisk in his younger days but his body has not always allowed him to operate at full capacity.",Yes,1,Top Order,1
+David Warner,110,110,3277,100,142.47,33.43,2300,12,0,337,122,0,0,Opening Batter,No,1,Top Order,1
+Travis Head,47,45,1197,91,156.67,29.19,764,4,0,129,55,0,0,Middle order Batter,No,2,Mid Order,2
+Glenn Maxwell,126,115,2835,145,155.76,29.22,1820,18,0,240,148,0,0,"Late in 2019, Maxwell took a mental-health break from the game. The time away, along with conversations about his role with white-ball captain Aaron Finch, helped revive his form - he made five scores of over 45 in six ODI innings in 2020, had an impressive IPL season with Royal Challengers Bangalore the following year. In January 2022, became the first batter to breach the 150-run mark in a BBL innings. Although remaining an IPL regular, he had two forgettable seasons in 2024 and 2025.",Yes,1,Top Order,1
+Marcus Stoinis,82,66,1338,78,147.51,31.85,907,24,0,110,65,0,0,"A powerful, versatile batter and medium-pace bowler, Marcus Stoinis has been a mainstay in Australia's limited-overs sides, a dominant presence in the BBL, and a sought-after IPL performer.",Yes,2,Mid Order,2
+Matthew Wade,92,68,1202,80,134.15,26.13,896,22,0,95,46,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Pat Cummins,57,27,158,28,118.79,10.53,133,12,0,11,7,0,0,Bowler,No,0,Low Order,3
+Mitchell Starc,65,21,98,14,98.0,9.8,100,11,0,4,2,0,0,Bowler,No,0,Low Order,3
+Adam Zampa,108,26,69,13,84.14,4.6,82,11,0,7,0,0,0,Bowler,No,0,Low Order,3
+Josh Hazlewood,60,12,29,13,103.57,9.66,28,9,0,2,1,0,0,Bowler,No,0,Low Order,3
+Sean Abbott,28,12,50,13,104.16,8.33,48,6,0,4,1,0,0,"Sean Abbott has developed into one of the most versatile bowling allrounders in Australian domestic cricket. A wicket-taking fast-medium bowler who also strikes the ball cleanly with the bat, and also a brilliant fielder, he made his return to international cricket late in 2019 against Pakistan in a T20I five years after his debut. It was a worthy reward for several outstanding seasons with the Sydney Sixers in the BBL where he was one of the most prolific wicket-takers in the competition and specialised in the death overs.",Yes,0,Low Order,3
+Cameron Green,21,20,521,62,160.3,32.56,325,4,0,42,31,0,0,Ben Stokes and Jofra Archer got the deficit below 100 in the morning but England's bowlers were unable to maintain sustained pressure,Yes,2,Mid Order,2
+Jason Behrendorff,17,2,7,5,77.77,7.0,9,1,0,0,0,0,0,Bowler,No,0,Low Order,3
+Steven Smith,67,55,1094,90,125.45,24.86,872,11,0,96,26,0,0,Top order Batter,No,2,Mid Order,2
+Kane Richardson,36,7,17,9,100.0,4.25,17,3,0,0,0,0,0,Bowler,No,0,Low Order,3
+Jos Buttler,144,132,3869,101,148.97,35.49,2597,23,0,350,172,0,0,Wicketkeeper Batter,No,1,Top Order,1
+Will Jacks,29,25,401,40,135.47,17.43,296,2,0,41,15,0,0,"But though his offspin is more than serviceable - and earned him an unlikely recall to England's Test squad for the 2025-26 Ashes - Jacks is primarily a powerful top-order batter who had long been tipped for the top. He shot to mainstream attention on Surrey's pre-season tour in 2019, when he hit a 25-ball hundred in a T10 friendly against Lancashire in Dubai, by which stage he had graduated from a spell with England's Under-19s which included a century against India in a Youth Test and the vice-captaincy at the 2018 World Cup.",Yes,0,Low Order,3
+Jonny Bairstow,80,72,1671,90,137.53,29.83,1215,16,0,148,76,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Harry Brook,52,44,1012,81,151.72,30.66,667,11,0,82,46,0,0,Middle order Batter,No,2,Mid Order,2
+Liam Livingstone,60,47,955,103,148.98,25.13,641,9,0,54,59,0,0,"Liam Livingstone broke into the spotlight when he made a T20I hundred off 42 balls against Pakistan in 2021 - the fastest century in the format by an England player. By then he had a reputation in English cricket as a batter equipped with plenty of raw power and the ability to dismantle good bowling attacks, a sharp outfielder, and a useful spinner who could turn the ball either way.",Yes,2,Mid Order,2
+Moeen Ali,92,75,1229,72,142.41,21.18,863,17,0,88,68,0,0,Unknown,Yes,2,Mid Order,2
+Sam Curran,64,38,450,50,131.57,17.3,342,12,0,24,22,0,0,"Perhaps the only real conclusion to that debate is it does not matter. Curran has developed into an X-factor cricketer of global repute. He was player of the T20 World Cup in 2022, taking 13 wickets at 11.38, with an economy rate of 6.52, emerging as a canny death bowler to take England to glory. He signed off with a player of the match performance in the final against Pakistan, taking 3 for 12.",Yes,2,Mid Order,2
+Jofra Archer,35,12,82,21,132.25,11.71,62,5,0,6,4,0,0,Bowler,No,0,Low Order,3
+Adil Rashid,134,41,155,22,88.57,7.38,175,20,0,12,1,0,0,Bowler,No,0,Low Order,3
+Mark Wood,38,7,27,10,96.42,13.5,28,5,0,2,0,0,0,Bowler,No,0,Low Order,3
+Will Tavaré,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Ben Duckett,20,20,527,84,153.64,29.27,343,2,0,69,8,0,0,Top order Batter,No,2,Mid Order,2
+Dawid Malan,62,60,1892,103,132.49,36.38,1428,8,0,194,62,0,0,Top order Batter,No,2,Mid Order,2
+Chris Woakes,33,17,147,37,125.64,16.33,117,8,0,9,7,0,0,"Then, at Lord's, he claimed 11 for 102 against Pakistan, becoming the first England bowler since Ian Botham in 1978 to take a five-wicket haul in each innings of a Test at the ground. He followed it with another seven wickets and a half-century in Manchester and five more wickets in Birmingham. His 26 wickets at 16.73 apiece were a record in a series between England and Pakistan. Woakes, finally, had arrived at the top level. He was named one of Wisden's Cricketers of the Year for his efforts.",Yes,0,Low Order,3
+Ben Stokes,43,36,585,52,128.0,21.66,457,9,0,42,22,0,0,"Stokes' ascendancy was anything but smooth - the first half of his career brought more infamy than fame - his early days best remembered perhaps for the 2016 T20 World Cup final, where Carlos Brathwaite hit him for four consecutive sixes in a last-over heist; and the 2017 Bristol nightclub brawl, which led to an arrest, trial, and temporary removal as England's vice-captain. Cleared of affray but battered reputationally, he missed the 2017-18 Ashes and was forced to rebuild both form and trust.",Yes,2,Mid Order,2
+H Ali,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Ray Holyer,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Jamie Overton,15,9,54,19,108.0,9.0,50,3,0,4,1,0,0,"Overton's cricketing development was in sync with his identical twin brother Craig, who is the older of the two by three minutes. They progressed through the Devon ranks, were playing first-team club cricket at Instow CC by the age of 14, and were soon playing for Somerset and England's Under-19s together. Jamie was always the quicker twin and later developed into the better batter, capable of winning games in short-form cricket with his powerful hitting from No. 7 or 8.",No,0,Low Order,3
+Kane Williamson,93,90,2575,95,123.08,33.44,2092,13,0,245,58,0,0,Top order Batter,No,1,Top Order,1
+Devon Conway,62,56,1675,99,127.47,37.22,1314,11,0,162,44,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Finn Allen,52,52,1285,137,163.27,25.19,787,1,0,113,89,0,0,Top order Batter,No,2,Mid Order,2
+Glenn Phillips,83,74,1929,108,140.59,31.11,1372,12,0,138,91,0,0,"Although he made his T20I debut for New Zealand in 2017, he only cemented his place in the white-ball sides in 2020, using regular appearances in the CPL to hone his skills. In November 2020 against West Indies, he scored a 46-ball T20I century, then the fastest for a New Zealander, and he finished 2021 with the most sixes in T20s that year. Batting primarily in the middle order, Phillips was instrumental in New Zealand's run to the 2021 T20 World Cup final, and played an unforgettable innings in the 2022 edition - a 64-ball 104 against Sri Lanka in a match in which the other 19 batters combined to score 149 runs off the bat. He kicked off 2023 with a counterattacking half-century from No. 7 against Pakistan that clinched New Zealand's first ODI series win in the subcontinent since 2008.",Yes,1,Top Order,1
+Daryl Mitchell,90,80,1674,72,138.8,27.0,1206,18,0,114,63,0,0,"Mitchell made his first-class debut at the end of the 2011-12 season and averaged 54.53 the following year. Though primarily a middle-order batter, his seam bowling became a useful asset over the years. He won a place in a New Zealand A squad to tour India and Sri Lanka, and while he found life tougher there, he responded with centuries in successive innings the following domestic season. An unbeaten 170 against Canterbury shortly before the England series in 2019 ensured he was in the frame for the debut that followed.",No,2,Mid Order,2
+Sandeep Sharma,2,1,1,1,100.0,0.0,1,1,0,0,0,0,0,Bowler,No,0,Low Order,3
+Mitchell Santner,122,80,848,77,127.32,18.43,666,34,0,67,31,0,0,Santner: 'Rohit puts fear in bowlers',No,2,Mid Order,2
+James Neesham,93,71,1010,48,149.62,20.2,675,21,0,77,54,0,0,Unknown,No,2,Mid Order,2
+Ish Sodhi,132,41,208,19,102.46,7.7,203,14,0,12,10,0,0,Bowler,No,0,Low Order,3
+Lockie Ferguson,43,15,29,14,80.55,3.62,36,7,0,0,2,0,0,Bowler,No,0,Low Order,3
+Tim Southee,126,50,303,39,138.99,11.22,218,23,0,20,18,0,0,Bowler,No,0,Low Order,3
+Trent Boult,61,15,58,16,90.62,8.28,64,8,0,3,2,0,0,Bowler,No,0,Low Order,3
+Hanuma Vihari,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,"India batter keen to score ""heaps of runs"" and help an upcoming team flourish",No,3,Tailender,4
+Cam Fletcher,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Wicketkeeper Batter,No,3,Tailender,4
+Aniket Parikh,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Bakhtawar Iqbal,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Aiden Markram,66,62,1577,70,143.88,29.2,1096,8,0,141,68,0,0,Middle order Batter,No,2,Mid Order,2
+Quinton de Kock,100,99,2771,100,140.02,30.78,1979,9,0,284,113,0,0,Wicketkeeper Batter,No,1,Top Order,1
+Reeza Hendricks,90,89,2504,117,129.2,28.78,1938,2,0,268,70,0,0,Opening Batter,No,1,Top Order,1
+Heinrich Klaasen,58,53,1000,81,141.84,23.25,705,10,0,72,52,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+David Miller,133,117,2630,106,140.56,32.87,1871,37,0,172,131,0,0,Middle order Batter,No,1,Top Order,1
+Tristan Stubbs,42,36,822,76,132.15,27.4,622,6,0,70,30,0,0,Batter,No,2,Mid Order,2
+Marco Jansen,23,17,195,54,140.28,15.0,139,4,0,13,15,0,0,"The first cricketer born in the 2000s to play for South Africa, Jansen began his cricket career as a batter, coached by his father, Koos, a former rugby player, who trained Marco and his twin brother Duan in their hometown, Potchefstroom.",Yes,0,Low Order,3
+Kagiso Rabada,70,28,184,22,117.19,15.33,157,16,0,18,6,0,0,Bowler,No,0,Low Order,3
+Anrich Nortje,44,14,30,12,60.0,3.75,50,6,0,1,1,0,0,Bowler,No,3,Tailender,4
+Jerry Nqolo,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Lungi Ngidi,56,18,59,13,81.94,11.8,72,13,0,5,1,0,0,Bowler,No,0,Low Order,3
+Gerald Coetzee,13,12,110,23,132.53,11.0,83,2,0,8,6,0,0,Bowler,No,0,Low Order,3
+Maahir Eksteen,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Jethro Eustice,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Andile Phehlukwayo,42,25,166,27,108.49,9.22,153,7,0,16,5,0,0,Unknown,No,0,Low Order,3
+Andrew Nqubane,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Wiaan Mulder,11,8,105,36,116.66,17.5,90,2,0,8,3,0,0,Unknown,No,0,Low Order,3
+Temba Bavuma,36,35,670,72,118.16,21.61,567,4,0,62,16,0,0,Middle order Batter,No,2,Mid Order,2
+Rilee Rossouw,29,27,767,109,159.79,34.86,480,5,0,69,39,0,0,Top order Batter,No,2,Mid Order,2
+Babar Azam,136,129,4429,122,128.45,39.54,3448,17,0,466,77,0,0,Batter,No,1,Top Order,1
+Mohammad Rizwan,106,93,3414,104,125.37,47.41,2723,21,0,285,95,0,0,Wicketkeeper Batter,No,1,Top Order,1
+Shaheen Shah Afridi,96,36,302,33,127.96,14.38,236,15,0,16,23,0,0,Bowler,No,0,Low Order,3
+Shadab Khan,112,58,792,52,140.17,18.0,565,14,0,56,38,0,0,Unknown,Yes,2,Mid Order,2
+Haris Rauf,94,31,143,34,118.18,8.41,121,14,0,8,9,0,0,Bowler,No,0,Low Order,3
+Fakhar Zaman,114,105,2360,91,131.76,23.83,1791,6,0,219,93,0,0,Opening Batter,No,1,Top Order,1
+Iftikhar Ahmed,66,55,998,62,129.1,24.34,773,14,0,66,44,0,0,Middle order Batter,Yes,2,Mid Order,2
+Imad Wasim,75,50,554,64,130.04,15.82,426,15,0,55,12,0,0,Unknown,Yes,2,Mid Order,2
+Naseem Shah,33,12,60,16,109.09,7.5,55,4,0,6,3,0,0,Bowler,No,0,Low Order,3
+Mohammad Amir,62,17,65,21,85.52,7.22,76,8,0,3,3,0,0,Bowler,No,0,Low Order,3
+Annabel Sutherland,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Mohammad Wasim,32,12,46,12,85.18,11.5,54,8,0,5,1,0,0,Bowler,No,0,Low Order,3
+S Nagaswamy,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Maaz Khan,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Bowler,No,3,Tailender,4
+Asif Ali,58,51,577,41,133.87,15.18,431,13,0,27,37,0,0,Middle order Batter,No,2,Mid Order,2
+Sarabjeeth Singh,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Mohammad Nawaz,86,60,839,45,135.98,18.64,617,15,0,62,45,0,0,"Mohammad Nawaz started out in cricket at the age of 14 as a left-arm medium-fast bowler and a middle-order batsman. An all-round performance of 60 runs and a four-for for Rawalpindi against Sialkot in an inter-region Under-16 tournament in 2008 earned him a place in the Pakistan side for the International Under-15 Championship in the West Indies. On the slow pitches of the Caribbean, he changed his bowling style to left-arm spin and transformed into a spin-bowling allrounder, with help from  coach Ameer Akbar and team manager Haroon Rashid.",Yes,2,Mid Order,2
+Shakib Al Hasan,129,127,2551,84,121.18,23.19,2105,17,0,258,53,0,0,"Easily the finest player Bangladesh have produced, Shakib Al Hasan is a canny, consistent and accurate bowler and an aggressive batter with a wide range of strokes in his repertoire. He has spent long periods at the top of the ICC's allrounder rankings across formats, a validation of his stature in the game.",Yes,1,Top Order,1
+Mahmudullah,141,130,2444,64,117.38,23.5,2082,26,0,184,77,0,0,"Allrounder Mahmudullah, a middle-order batter who bowls useful offspin and is one of Bangladesh's best fielders of all time, grew into one of the five pillars of the country's set-up in their post-2010 period of growth and relative success. He is in the modern group of allrounders who have aggregated 10,000 runs, 100 wickets and 100 catches in international cricket across formats.",Yes,1,Top Order,1
+Litton Das,120,118,2655,83,126.48,23.49,2099,5,0,258,81,0,0,Wicketkeeper Batter,No,1,Top Order,1
+Najmul Hossain Shanto,50,48,987,71,109.06,22.95,905,5,0,89,20,0,0,Top order Batter,No,2,Mid Order,2
+Mustafizur Rahman,126,37,112,15,77.77,5.6,144,17,0,6,5,0,0,Bowler,No,0,Low Order,3
+Shoriful Islam,59,24,89,16,117.1,5.93,76,9,0,9,4,0,0,Bowler,No,0,Low Order,3
+Taijul Islam,2,1,0,0,0.0,0.0,1,1,0,0,0,0,0,"Taijul Islam is another in a long line of left-arm spinners that Bangladesh have produced, but in his first international season he has come up with two outstanding displays which have made him stand out. In only his third Test, against ZImbabwe in Mirpur, he took 8 for 39, the best figures by a Bangladesh bowler in Tests. A month later, making his ODI debut against the same opponents at the same venue, he took a hat-trick, becoming the first bowler ever to take a hat-trick on ODI debut.",No,3,Tailender,4
+Mehidy Hasan Miraz,34,29,418,46,116.75,16.72,358,4,0,37,10,0,0,Bangladesh were blessed to have more than one top-class allrounder in a generation when offspinner-batter Mehidy Hasan Miraz came along during Shakib Al Hasan's career.,Yes,0,Low Order,3
+Yasir Ali,11,11,128,42,142.22,16.0,90,3,0,12,5,0,0,Middle order Batter,No,0,Low Order,3
+Earl Collymore,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Corey Anderson,42,34,697,94,126.03,24.89,553,6,0,40,35,0,0,"Anderson, who would not look out of place in the All Blacks' front row, became the youngest New Zealand player to gain a contract when, at 16, he was awarded the deal that Chris Harris declined. Anderson had already appeared for Canterbury the previous year and, within a year, he had played for New Zealand A, as well as in the State final. A left-arm pace bowler and middle-order batsman, Anderson played in the Under-19 World Cup in Malaysia in 2008 and two years later again made the squad for the tournament, which was held at home in New Zealand.",No,2,Mid Order,2
+Kemar Roach,11,1,3,3,150.0,0.0,2,1,0,0,0,0,0,Bowler,No,0,Low Order,3
+Usman Ashraf,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Hamza Shaikh,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Cian Dickinson,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+David Wakefield,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Earl Collymore,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Corey Anderson,42,34,697,94,126.03,24.89,553,6,0,40,35,0,0,"Anderson, who would not look out of place in the All Blacks' front row, became the youngest New Zealand player to gain a contract when, at 16, he was awarded the deal that Chris Harris declined. Anderson had already appeared for Canterbury the previous year and, within a year, he had played for New Zealand A, as well as in the State final. A left-arm pace bowler and middle-order batsman, Anderson played in the Under-19 World Cup in Malaysia in 2008 and two years later again made the squad for the tournament, which was held at home in New Zealand.",No,2,Mid Order,2
+Earl Collymore,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Corey Anderson,42,34,697,94,126.03,24.89,553,6,0,40,35,0,0,"Anderson, who would not look out of place in the All Blacks' front row, became the youngest New Zealand player to gain a contract when, at 16, he was awarded the deal that Chris Harris declined. Anderson had already appeared for Canterbury the previous year and, within a year, he had played for New Zealand A, as well as in the State final. A left-arm pace bowler and middle-order batsman, Anderson played in the Under-19 World Cup in Malaysia in 2008 and two years later again made the squad for the tournament, which was held at home in New Zealand.",No,2,Mid Order,2
+Kemar Roach,11,1,3,3,150.0,0.0,2,1,0,0,0,0,0,Bowler,No,0,Low Order,3
+Usman Ashraf,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Hamza Shaikh,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Cian Dickinson,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+David Wakefield,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Peter Handscomb,2,2,33,20,100.0,33.0,33,1,0,1,0,0,0,Batter,No,0,Low Order,3
+Doodles Tapscott,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Right arm Bowler,No,3,Tailender,4
+Dwight Mais,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+William Perkins,1,1,9,9,81.81,9.0,11,0,0,1,0,0,0,Wicketkeeper Batter,No,0,Low Order,3
+Muhamad Ramzan,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Sanjay Satpathy,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Jeremy Gordon,17,3,4,2,50.0,4.0,8,2,0,0,0,0,0,Bowler,No,3,Tailender,4
+Nikhil Dutta,25,7,80,27,160.0,26.66,50,4,0,5,5,0,0,Bowler,No,0,Low Order,3
+Shreyas Movva,24,20,346,37,108.12,23.06,320,5,0,25,8,0,0,Wicketkeeper Batter,No,0,Low Order,3
+Ravinderpal Singh,43,36,701,101,141.04,24.17,497,7,0,48,38,0,0,Batter,No,2,Mid Order,2
+Dilpreet Bajwa,17,17,397,56,133.22,28.35,298,3,0,37,14,0,0,Unknown,No,2,Mid Order,2
+Rishiv Joshi,7,2,9,8,112.5,4.5,8,0,0,0,1,0,0,Bowler,No,0,Low Order,3
+Rayyan Pathan,14,14,477,107,157.42,39.75,303,2,0,51,21,0,0,Unknown,No,2,Mid Order,2
+Junaid Siddiqui,22,8,51,21,113.33,10.2,45,3,0,2,2,0,0,Unknown,No,0,Low Order,3
+Aaron Johnson,31,31,910,121,147.24,32.5,618,3,0,85,60,0,0,Batter,No,2,Mid Order,2
+Gillon Tyson,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Aaron Johnson,31,31,910,121,147.24,32.5,618,3,0,85,60,0,0,Batter,No,2,Mid Order,2
+Corey Anderson,42,34,697,94,126.03,24.89,553,6,0,40,35,0,0,"Anderson, who would not look out of place in the All Blacks' front row, became the youngest New Zealand player to gain a contract when, at 16, he was awarded the deal that Chris Harris declined. Anderson had already appeared for Canterbury the previous year and, within a year, he had played for New Zealand A, as well as in the State final. A left-arm pace bowler and middle-order batsman, Anderson played in the Under-19 World Cup in Malaysia in 2008 and two years later again made the squad for the tournament, which was held at home in New Zealand.",No,2,Mid Order,2
+William Perkins,1,1,9,9,81.81,9.0,11,0,0,1,0,0,0,Wicketkeeper Batter,No,0,Low Order,3
+Earl Collymore,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Unknown,No,3,Tailender,4
+Monank Patel,43,36,920,104,137.51,27.87,669,3,0,100,29,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Monank Patel,43,36,920,104,137.51,27.87,669,3,0,100,29,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Aaron Jones,48,43,770,94,114.58,24.06,672,11,0,41,39,0,0,Top order Batter,No,2,Mid Order,2
+Andries Gous,25,24,751,81,145.26,32.65,517,1,0,65,41,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Ali Khan,18,5,15,14,136.36,7.5,11,3,0,1,1,0,0,Bowler,No,0,Low Order,3
+Harmeet Singh,25,17,235,38,148.73,18.07,158,4,0,12,15,0,0,Unknown,No,0,Low Order,3
+Jasdeep Singh,30,13,91,31,92.85,7.58,98,1,0,2,5,0,0,Bowler,No,0,Low Order,3
+Milind Kumar,21,17,322,56,105.57,32.2,305,7,0,19,6,0,0,Unknown,No,2,Mid Order,2
+Nisarg Patel,21,12,115,28,109.52,19.16,105,6,0,9,2,0,0,Unknown,No,0,Low Order,3
+Corey Anderson,42,34,697,94,126.03,24.89,553,6,0,40,35,0,0,"Anderson, who would not look out of place in the All Blacks' front row, became the youngest New Zealand player to gain a contract when, at 16, he was awarded the deal that Chris Harris declined. Anderson had already appeared for Canterbury the previous year and, within a year, he had played for New Zealand A, as well as in the State final. A left-arm pace bowler and middle-order batsman, Anderson played in the Under-19 World Cup in Malaysia in 2008 and two years later again made the squad for the tournament, which was held at home in New Zealand.",No,2,Mid Order,2
+Nosthush Kenjige,23,8,10,6,47.61,2.0,21,3,0,0,0,0,0,Bowler,No,3,Tailender,4
+Saurabh Netravalkar,41,10,42,12,89.36,7.0,47,4,0,2,1,0,0,Bowler,No,0,Low Order,3
+Shadley van Schalkwyk,14,11,104,18,118.18,20.8,88,6,0,8,3,0,0,"Shadley van Schalkwyk came through as a fast-medium bowler for Eagles and Free State. A product of the famous Wynberg Boys' High School, whose alumni includes Jacques Kallis and Allan Lamb. After impressing with the bat on a tour to Pakistan with his school side in 2006, he was drafted into the South African Academy. He made his List A debut for Western Province in February 2008, and had a quiet time in his first first-class appearance nine months later. He played every game of Eagles' 2009 Pro20 series, and was part of their squad for the inaugural Champions League Twenty20 the same year.",No,0,Low Order,3
+Steven Taylor,32,29,822,101,133.65,31.61,615,3,0,90,35,0,0,Opening Batter,No,2,Mid Order,2
+Shayan Jahangir,19,18,371,61,134.42,30.91,276,6,0,33,13,0,0,Batter,No,2,Mid Order,2
+Scott Edwards,82,73,1226,99,125.35,22.7,978,19,0,97,29,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Max O'Dowd,87,84,2309,133,122.29,29.98,1888,7,0,239,54,0,0,Opening Batter,No,1,Top Order,1
+Vikramjit Singh,29,27,400,52,112.99,14.81,354,0,0,33,17,0,0,Opening Batter,No,0,Low Order,3
+Bas de Leede,45,40,723,91,101.4,24.93,713,11,0,52,18,0,0,Unknown,No,2,Mid Order,2
+Logan van Beek,31,20,102,23,80.95,7.84,126,7,0,3,1,0,0,Bowler,No,0,Low Order,3
+Teja Nidamanuru,26,19,244,36,108.44,12.84,225,0,0,10,13,0,0,"""It's the work that goes in which is nice,"" says Netherlands batter, after spirited half-century against India",No,0,Low Order,3
+Sybrand Engelbrecht,12,10,280,75,132.7,31.11,211,1,0,21,12,0,0,The Netherlands batter signed off with a spectacular save against Sri Lanka,No,2,Mid Order,2
+Tim Pringle,22,15,121,35,97.58,9.3,124,2,0,5,5,0,0,"Max O'Dowd showed the patience required to get the job done in the chase, even as Nepal's bowlers applied significant pressure of their own",No,0,Low Order,3
+Aryan Dutt,26,14,114,30,101.78,16.28,112,7,0,7,3,0,0,Bowler,No,0,Low Order,3
+Vivian Kingma,26,6,10,4,47.61,2.5,21,2,0,0,0,0,0,Bowler,No,3,Tailender,4
+Saqib Zulfiqar,12,8,77,25,104.05,12.83,74,2,0,4,2,0,0,Unknown,No,0,Low Order,3
+Michael Levitt,26,25,866,135,142.2,36.08,609,1,0,74,46,0,0,Top order Batter,No,2,Mid Order,2
+Wesley Barresi,46,44,812,75,115.01,21.94,706,7,0,71,21,0,0,Batter,No,2,Mid Order,2
+Kyle Klein,17,9,42,16,82.35,5.25,51,1,0,2,0,0,0,Bowler,No,0,Low Order,3
+Wanindu Hasaranga,90,73,773,71,126.3,13.32,612,15,0,76,17,0,0,"A bruising lower-middle order batsman, and an aggressive legbreak bowler, Wanidu Hasaranga graduated from a strong Richmond College outfit, had a fine run in Sri Lanka's 2015 and 2016 Under-19 teams, and has made a promising start to his domestic cricket career.",No,2,Mid Order,2
+Charith Asalanka,70,68,1357,80,126.35,22.61,1074,8,0,92,64,0,0,Unknown,No,2,Mid Order,2
+Kusal Mendis,95,95,2286,86,130.18,25.4,1756,5,0,200,91,0,0,Wicketkeeper Batter,No,1,Top Order,1
+Pathum Nissanka,79,78,2345,107,126.96,31.68,1847,4,0,239,64,0,0,Top order Batter,No,1,Top Order,1
+Kamindu Mendis,35,31,540,65,124.71,19.28,433,3,0,44,22,0,0,"Though foremost a batsman who scores heavily square of the wicket, it is for his unique skill set with the ball that Kamindu Mendis had gained an international reputation long before he entered a national squad. He bowls finger spin with both arms, and does it with skill and accuracy - his offbreaks not quite as good as his left-arm orthodox, but not far off. Understandably, his potential has impressed coaches. In the age of T20, a bowler who can spin it away from both right and left-handers, not to mention employ different lines of attack to the same batsman, could potentially have team owners and data analysts drooling, so long as Kamindu continues to develop those skills.",No,2,Mid Order,2
+Sadeera Samarawickrama,19,18,310,61,109.92,19.37,282,2,0,32,2,0,0,Wicketkeeper Batter,No,0,Low Order,3
+Angelo Mathews,90,73,1416,81,120.51,27.76,1175,22,0,92,50,0,0,"He began his international career with ambitions of becoming a genuine allrounder, but over time came to give primacy to his batting, effectively playing as a specialist batter in the Test side, providing solidity to the lower-middle order. Against Pakistan in December 2013, he batted for seven and a half hours to make an unbeaten 157 (having already scored 91 in the first innings) and save a Test in Abu Dhabi.",Yes,2,Mid Order,2
+Dasun Shanaka,119,107,1676,74,123.69,20.19,1355,24,0,123,84,0,0,"An explosive middle-order batsman, and steady right-arm seam bowler, Dasun Shanaka worked his way into Sri Lanka's T20 side through several seasons of good performances for Sinhalese Sports Club. Born and educated in Negombo, Shanaka made his T20 international debut against Pakistan in August 2015, but it wasn't until the following domestic season that he achieved wide acclaim. Batting at No. 4 in an AIA Premier T20 match against Saracens Sports Club, Shanaka struck a Sri Lankan record 16 sixes in an innings worth 123 from 46 balls. That wasn't even his biggest T20 score of the last week. He had hit 131 off 48 balls against Galle Cricket Club one week earlier.",No,1,Top Order,1
+Dhananjaya de Silva,45,44,847,66,115.86,21.17,731,4,0,71,18,0,0,"A stylish middle-order batter who also props up Sri Lanka's mediocre batting line-up with fighting knocks, de Silva is a treat to watch.",No,2,Mid Order,2
+Maheesh Theekshana,72,72,1903,0,23.6,27.57,0,0,0,0,0,0,0,Bowler,No,2,Mid Order,2
+Dunith Wellalage,6,6,176,0,20.1,25.14,0,0,0,0,0,0,0,Bowler,No,0,Low Order,3
+Dushmantha Chameera,69,69,1992,0,19.5,25.87,0,0,0,0,0,0,0,Bowler,No,2,Mid Order,2
+Nuwan Thushara,29,29,784,0,16.3,21.77,0,0,0,0,0,0,0,Bowler,No,0,Low Order,3
+Matheesha Pathirana,21,20,566,0,12.6,18.25,0,0,0,0,0,0,0,Bowler,No,3,Tailender,4
+Dilshan Madushanka,15,15,478,0,19.6,31.86,0,0,0,0,0,0,0,Bowler,No,0,Low Order,3
+Asitha Fernando,7,6,208,0,30.0,52.0,0,0,0,0,0,0,0,Bowler,No,2,Mid Order,2
+Vijayakanth Viyaskanth,2,2,56,0,48.0,56.0,0,0,0,0,0,0,0,Bowler,No,2,Mid Order,2
+Bhanuka Rajapaksa,45,40,744,77,130.52,22.54,570,7,0,64,31,0,0,Top order Batter,No,2,Mid Order,2
+Janith Liyanage,8,7,95,41,85.58,23.75,111,3,0,5,1,0,0,"Pathum Nissanka, Kusal Mendis and Janith Liyanage's fifties gave Sri Lanka 290, and the bowlers then stopped New Zealand 140 runs short",No,0,Low Order,3
+Avishka Fernando,39,37,376,37,92.15,11.05,408,3,0,28,8,0,0,Opening Batter,No,0,Low Order,3
+Kusal Perera,93,91,2312,101,132.87,26.57,1740,4,0,223,72,0,0,Wicketkeeper Batter,No,1,Top Order,1
+Binura Fernando,25,25,716,0,21.2,29.83,0,0,0,0,0,0,0,Bowler,No,2,Mid Order,2
+Chamika Karunaratne,45,42,990,0,29.4,41.25,0,0,0,0,0,0,0,Maharoof: 'Hope Mendis the captain remains the same batter',No,2,Mid Order,2
+Jeffrey Vandersay,17,17,489,0,46.0,61.12,0,0,0,0,0,0,0,Bowler,No,2,Mid Order,2
+Dushan Hemantha,3,2,21,14,110.52,21.0,19,1,0,2,0,0,0,Head coach Chris Silverwood backs Sri Lanka's rookie bowlers in the absence of seniors,No,0,Low Order,3
+Dinesh Chandimal,69,62,1066,66,103.49,19.38,1030,7,0,90,22,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Chamindu Wickramasinghe,3,3,14,6,127.27,0.0,11,3,0,2,0,0,0,Unknown,No,0,Low Order,3
+Nuwanidu Fernando,3,3,13,7,65.0,4.33,20,0,0,1,0,0,0,Batter,No,3,Tailender,4
+Pavan Rathnayake,3,1,8,8,72.72,8.0,11,0,0,0,0,0,0,Top order Batter,No,0,Low Order,3
+Eshan Malinga,5,5,158,0,21.0,31.6,0,0,0,0,0,0,0,Bowler,No,0,Low Order,3
+Kamil Mishara,13,13,351,76,127.63,31.9,275,2,0,29,15,0,0,Opening Batter,No,2,Mid Order,2
+Eshan Malinga,5,5,158,0,21.0,31.6,0,0,0,0,0,0,0,Bowler,No,0,Low Order,3
+David Warner,110,110,3277,100,142.47,33.43,2300,12,0,337,122,0,0,Opening Batter,No,1,Top Order,1
+Pat Cummins,57,57,1556,0,19.0,23.57,0,0,0,0,0,0,0,Bowler,No,2,Mid Order,2
+Marcus Stoinis,82,66,1338,78,147.51,31.85,907,24,0,110,65,0,0,"A powerful, versatile batter and medium-pace bowler, Marcus Stoinis has been a mainstay in Australia's limited-overs sides, a dominant presence in the BBL, and a sought-after IPL performer.",No,2,Mid Order,2
+Jake Fraser-McGurk,8,8,115,50,133.72,14.37,86,0,0,16,3,0,0,Batter,No,0,Low Order,3
+Matthew Wade,92,68,1202,80,134.15,26.13,896,22,0,95,46,0,0,Wicketkeeper Batter,No,2,Mid Order,2
+Glenn Maxwell,126,115,2835,145,155.76,29.22,1820,18,0,240,148,0,0,"Late in 2019, Maxwell took a mental-health break from the game. The time away, along with conversations about his role with white-ball captain Aaron Finch, helped revive his form - he made five scores of over 45 in six ODI innings in 2020, had an impressive IPL season with Royal Challengers Bangalore the following year. In January 2022, became the first batter to breach the 150-run mark in a BBL innings. Although remaining an IPL regular, he had two forgettable seasons in 2024 and 2025.",No,1,Top Order,1
+Steven Smith,67,55,1094,90,125.45,24.86,872,11,0,96,26,0,0,Top order Batter,No,2,Mid Order,2
+Rashid Khan,108,68,602,48,131.72,15.05,457,28,0,38,40,0,0,"Rashid Khan has been Afghanistan's first global superstar, and the key to their successes in their early years in international cricket. His extraordinarily effective legspin has made him one of the greatest T20 bowlers ever, among the first names on wishlists of teams in leagues all around the world.",No,2,Mid Order,2
+Rahmanullah Gurbaz,80,80,2067,100,134.83,25.83,1533,0,0,161,113,0,0,Wicketkeeper Batter,No,1,Top Order,1
+Azmatullah Omarzai,60,50,693,53,120.31,16.5,576,8,0,43,31,0,0,"That same year, he made his maiden ODI half-century, against Bangladesh, and followed it up in the ODI World Cup with a composed 62 against India, a fifty against Sri Lanka, and an unbeaten 97 against South Africa, underscoring his growing maturity as a batter. He finished the year with 455 runs in ODIs at an average of 57.",No,2,Mid Order,2
+Najibullah Zadran,107,95,1830,73,137.8,29.51,1328,33,0,126,97,0,0,Middle order Batter,No,1,Top Order,1
+Mohammad Nabi,145,135,2417,89,136.55,22.37,1770,27,0,166,122,0,0,"Nabi announced he would retire after the 2025 Champions Trophy, only to walk back that decision, driven by the dream of playing alongside his son Hassan Eisakhil, a top-order batter with early promise in T20s.",No,1,Top Order,1
+Ibrahim Zadran,58,58,1558,72,110.88,30.54,1405,7,0,141,35,0,0,Opening Batter,No,2,Mid Order,2
+Karim Janat,75,56,759,56,117.67,16.86,645,11,0,53,33,0,0,Unknown,No,2,Mid Order,2
+Nangeyalia Kharote,7,6,30,23,96.77,15.0,31,4,0,2,2,0,0,Unknown,No,0,Low Order,3
+Mujeeb Ur Rahman,58,16,81,23,114.08,11.57,71,9,0,10,3,0,0,Bowler,No,0,Low Order,3
+Noor Ahmad,22,12,70,14,92.1,7.77,76,3,0,2,5,0,0,Bowler,No,0,Low Order,3
+Naveen-ul-Haq,48,14,44,13,67.69,4.88,65,5,0,5,1,0,0,Bowler,No,0,Low Order,3
+Fazalhaq Farooqi,51,15,17,4,45.94,5.66,37,12,0,1,0,0,0,Bowler,No,3,Tailender,4
+Fareed Ahmad,38,6,33,24,84.61,16.5,39,4,0,5,0,0,0,Bowler,No,0,Low Order,3
+Farmanullah,1,1,12,12,120.0,12.0,10,0,0,0,1,0,0,Unknown,No,0,Low Order,3
+Sediqullah Atal,22,22,470,73,117.79,23.5,399,2,0,30,23,0,0,Opening Batter,No,2,Mid Order,2
+Gulbadin Naib,78,67,986,57,121.57,20.54,811,19,0,74,44,0,0,Unknown,No,2,Mid Order,2
+Sharafuddin Ashraf,23,13,63,18,94.02,10.5,67,7,0,5,2,0,0,Top-order batter Ibrahim Zadran and allrounder Sharafuddin Ashraf have also been included,Yes,0,Low Order,3
+Bilal Sami,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,Bowler,No,3,Tailender,4
+Shahidullah,6,5,104,49,130.0,34.66,80,2,0,10,4,0,0,Unknown,No,2,Mid Order,2
+Abdollah Ahmadzai,7,2,6,6,300.0,6.0,2,1,0,0,1,0,0,Bowler,No,0,Low Order,3
+AM Ghazanfar,5,3,7,7,77.77,2.33,9,0,0,0,1,0,0,Bowler,No,0,Low Order,3
+Imran,1,1,5,5,55.55,5.0,9,0,0,1,0,0,0,Opening Batter,No,3,Tailender,4
+Ijaz Ahmad Ahmadzai,4,4,41,16,80.39,10.25,51,0,0,2,2,0,0,Unknown,No,0,Low Order,3
+Darwish Rasooli,21,19,287,66,113.88,16.88,252,2,0,21,10,0,0,Top order Batter,No,0,Low Order,3
+Bashir Ahmad,1,1,2,2,40.0,0.0,5,1,0,0,0,0,0,Bowler,No,3,Tailender,4
+Wafiullah Tarakhil,2,2,12,11,70.58,6.0,17,0,0,0,1,0,0,Batter,No,0,Low Order,3
+Hazratullah Zazai,45,45,1160,162,132.72,27.61,874,3,0,110,66,0,0,Opening Batter,No,2,Mid Order,2
